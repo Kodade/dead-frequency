@@ -1,6 +1,6 @@
 # Dead Frequency
 
-Pilot a submarine through silent wrecks where every sonar pulse can give you away. M0 is the runnable scaffold. Start with [the handoff](docs/HANDOFF.md) and verify the [milestone plan](docs/PLAN.md) against current issues and source.
+Pilot a submarine through silent wrecks where every sonar pulse can give you away. [First dive](docs/FIRST-DIVE.md) is playable. Start with [the handoff](docs/HANDOFF.md) and verify the [milestone plan](docs/PLAN.md) against current issues and source.
 
 ## Local workflow
 

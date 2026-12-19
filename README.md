@@ -6,14 +6,14 @@ Pilot a submarine through silent wrecks where every sonar pulse can give you awa
 
 **Single-player** · Godot 4.8 · GDScript · Desktop first · [MIT](LICENSE)
 
-> **Development status — M0**
-> The starter scene and automated checks are ready. The features below describe upcoming milestones. There is no published build yet.
+> **Development status — M1**
+> First dive is playable. Hunter behavior, expanded life support and tape playback are future milestones. There is no published build yet.
 
 The chart ends at the wreck. One ping could reveal the gap in the hull. It could also tell whatever is circling the ship exactly where to find you.
 
 [Design guide](DESIGN.md) · [First dive concept](assets/brand/first-dive.png) · [Social card](assets/brand/dead-frequency-social.png)
 
-## How a session plays
+## Planned campaign
 
 1. Descend from a support vessel and navigate a wreck with a dim lamp and intermittent sonar.
 2. Balance battery, oxygen and hull damage while deciding when to ping and when to drift silently.
@@ -23,9 +23,9 @@ The chart ends at the wreck. One ping could reveal the gap in the hull. It could
 
 Green phosphor returns, scratched instrument glass, distant hull knocks and lights just beyond visual range. Make every critical warning available visually.
 
-**Proposed controls** — WASD for thrust and yaw, Q/E for depth, Space for a sonar pulse, F for recovery and Escape to pause.
+**W/S** thrust forward or reverse, **A/D** turn, **Q** rises and **E** dives. **Space** sends a ping. Press **F** within 1.6 m of a sampled recorder before the diamond clears. **Esc** pauses or resumes. **B** aborts while paused. **R** retries after success, failure or abort. Losing focus pauses the dive.
 
-## Run the scaffold
+## Run First dive
 
 Install the standard Godot 4.8 stable editor and put `godot` on PATH. From the repository root run
 
@@ -36,13 +36,13 @@ godot --path .
 scripts/accept.sh
 ```
 
-`scripts/accept.sh` imports the project, runs a headless scene test and boots the main scene for a few frames. Test controls and packaging separately.
+`scripts/accept.sh` imports the project, checks sonar and flies a headless route and boots the main scene for a few frames. Test controls and packaging separately.
 
 Open the [sonar study](assets/brand/sonar.html) locally in a browser. Send a ping or scrub the timeline to see a recorded contact age and clear. The scene is an illustration with a fixed camera.
 
 ## First playable build
 
-Pilot from the buoy to one wreck, ping a hidden contact, recover a recorder and surface. Allow abort and retry.
+Follow the wreck arrow, dive to the hold and ping. The range stays fixed as you move. Use the diamond and measured depth to approach. After recovery, return to the buoy and surface within 120 seconds of launch. See the [repeatable route and verification notes](docs/FIRST-DIVE.md).
 
 ## Roadmap
 
