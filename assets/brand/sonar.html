@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dead Frequency · Sonar study</title>
+  <link rel="stylesheet" href="sonar.css">
+  <script src="sonar.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Dead Frequency</h1>
+    <span>First dive / Sonar study</span>
+  </header>
+  <figure>
+    <img src="cargo-hold.png" alt="A small orange submarine lights the entrance to a sunken cargo hold.">
+    <svg viewBox="0 0 1280 720" aria-hidden="true">
+      <defs>
+        <linearGradient id="shade" x2="0" y2="1">
+          <stop stop-color="#020f13" stop-opacity=".94"/>
+          <stop offset=".23" stop-color="#020f13" stop-opacity="0"/>
+          <stop offset=".64" stop-color="#020f13" stop-opacity="0"/>
+          <stop offset="1" stop-color="#020f13" stop-opacity=".94"/>
+        </linearGradient>
+        <radialGradient id="scope">
+          <stop stop-color="#123e34"/>
+          <stop offset="1" stop-color="#021813"/>
+        </radialGradient>
+        <pattern id="scan" width="1" height="4" patternUnits="userSpaceOnUse">
+          <rect width="1" height="1" fill="#031014" opacity=".45"/>
+        </pattern>
+      </defs>
+      <g id="wave" transform="translate(555 358) scale(1 .75)" fill="none" stroke="currentColor">
+        <circle stroke-width="10" opacity=".09"/>
+        <circle opacity=".74" stroke-width="1.6"/>
+        <circle stroke-dasharray="3 12" opacity=".65"/>
+      </g>
+      <rect width="1280" height="720" fill="url(#shade)"/>
+      <g transform="translate(40 40)">
+        <path d="M0 0h6v17H0zM10 0h6v17h-6zM20 0h6v17h-6z" fill="#ff6a25"/>
+        <text x="42" y="15" class="cap">DIVE 01</text>
+        <path d="M143 1V16" stroke="#92b7b6"/>
+        <text x="164" y="15" class="cap quiet">CARGO HOLD</text>
+        <text y="58" class="goal">Recover the recorder</text>
+      </g>
+      <g transform="translate(1240 40)" text-anchor="end">
+        <text y="15" class="cap quiet">DEPTH</text>
+        <text y="61" class="number">086.0<tspan font-size="19"> M</tspan></text>
+        <path id="gauge" stroke="#92b7b6"/>
+        <path d="M0 185h-26l-8 5 8 5H0Z" fill="#ff6a25"/>
+      </g>
+      <g id="contact" transform="translate(980 146)">
+        <path class="target" d="M-14 0L0-14L14 0L0 14Z"/>
+        <path d="M-15-6L-44-33H-68" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="-252" y="-51" width="184" height="36" fill="#031014" opacity=".92"/>
+        <text id="tag" x="-160" y="-27" text-anchor="middle">RETURN  5.2 M</text>
+      </g>
+      <g transform="translate(137 576)">
+        <circle r="103" fill="#031014" stroke="#39625e" stroke-width="2"/>
+        <circle r="98" fill="url(#scope)" stroke="#0d292d" stroke-width="5"/>
+        <path id="ticks" stroke="#92b7b6" stroke-width="1.4"/>
+        <g fill="none" stroke="#75ffaa" opacity=".35">
+          <circle r="80"/><circle r="60"/><circle r="40"/><circle r="20"/>
+          <path d="M-80 0H80M0-80V80" stroke-dasharray="2 4"/>
+        </g>
+        <circle id="pulse" fill="none" stroke="#75ffaa" stroke-width="2"/>
+        <circle r="96" fill="url(#scan)"/>
+        <path fill="#ff6a25" d="M-7 6L0-10L7 6L0 3Z" transform="rotate(56)"/>
+        <path id="blip" class="target" d="M0-6L6 0L0 6L-6 0Z"/>
+      </g>
+      <g transform="translate(266 564)">
+        <text id="mode" y="0" class="cap">LAST RETURN</text>
+        <text id="range" y="43" class="number">5.2 M</text>
+        <text id="age" y="74" class="quiet">AGE 0.3 S</text>
+      </g>
+      <g transform="translate(1239 617)" text-anchor="end">
+        <text class="cap quiet">THRUST  0%</text>
+        <g transform="translate(-188 19)">
+          <rect width="86" height="33" rx="3" fill="#031014" stroke="#92b7b6"/>
+          <text x="43" y="23" text-anchor="middle">SPACE</text>
+          <text x="188" y="24" class="cap">PING</text>
+          <path d="M108 7a10 10 0 0 0 0 19M114 11a6 6 0 0 0 0 11" fill="none" stroke="#75ffaa" stroke-width="2"/>
+        </g>
+      </g>
+    </svg>
+  </figure>
+  <section aria-label="Study controls">
+    <div class="row">
+      <button id="play" type="button">Send ping</button>
+      <button id="mute" type="button" aria-pressed="false">Sound off</button>
+      <label for="time">Time since ping</label>
+      <output for="time" id="readout"></output>
+    </div>
+    <input type="range" id="time" value="1250" min="0" max="5200" step="1">
+    <div class="row">
+      <button data-ms="900">Short of wreck</button>
+      <button data-ms="1250">Fresh return</button>
+      <button data-ms="3240">Stale return</button>
+      <button data-ms="5200">Clear</button>
+    </div>
+    <p role="status"></p>
+    <footer>Illustrated HUD study · Fixed camera and sample contact · No game simulation</footer>
+  </section>
+</main>
+</body>
+</html>

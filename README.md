@@ -1,3 +1,5 @@
+![Dead Frequency. An orange submarine lights a breach in a sunken freighter.](assets/brand/repo-header.png)
+
 # Dead Frequency
 
 Pilot a submarine through silent wrecks where every sonar pulse can give you away.
@@ -8,6 +10,8 @@ Pilot a submarine through silent wrecks where every sonar pulse can give you awa
 > The starter scene and automated checks are ready. The features below describe upcoming milestones. There is no published build yet.
 
 The chart ends at the wreck. One ping could reveal the gap in the hull. It could also tell whatever is circling the ship exactly where to find you.
+
+[Design guide](DESIGN.md) · [First dive concept](assets/brand/first-dive.png) · [Social card](assets/brand/dead-frequency-social.png)
 
 ## How a session plays
 
@@ -33,6 +37,8 @@ scripts/accept.sh
 ```
 
 `scripts/accept.sh` imports the project, runs a headless scene test and boots the main scene for a few frames. Test controls and packaging separately.
+
+Open the [sonar study](assets/brand/sonar.html) locally in a browser. Send a ping or scrub the timeline to see a recorded contact age and clear. The scene is an illustration with a fixed camera.
 
 ## First playable build
 

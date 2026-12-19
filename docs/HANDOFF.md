@@ -4,15 +4,17 @@ Open this repository as its own project in T3 Code. Select Astra 6.3 in a fresh 
 
 ```text
 Orchestrate Dead Frequency in Kodade/dead-frequency. Work only in this checkout.
-Read AGENTS.md, README.md, docs/PLAN.md and the current GitHub issues.
+Read AGENTS.md, README.md, DESIGN.md, docs/PLAN.md and the current GitHub issues.
 Verify the branch and run scripts/accept.sh before editing. Use the standard Godot 4.8 editor.
 Start with the first unfinished milestone. At handoff it is M1, First dive.
 
 Pilot from the buoy to one wreck, ping a hidden contact, recover a recorder and surface. Allow abort and retry.
+
+Open assets/brand/sonar.html locally to compare fresh, stale and expired returns. In the scaffold the wreck is sqrt(27) units from the origin. A 4.5-unit pulse misses. Calculate range in 3D and preserve each sample's position and time. The study's timings are illustrative.
 
 Test the near and far edges of a pulse, stale returns, silent drift and an extraction with the last oxygen reserve.
 
 Own integration and final verification. Keep independent worker changes in separate worktrees if delegating. Extend automated checks and play the result. Document controls, repeatable test steps, evidence and any unverified behavior. Review the full diff and include the test plan in the milestone PR. Follow the owner's merge workflow. Leave releases and deployments for explicit approval.
 ```
 
-[Open issues](https://github.com/Kodade/dead-frequency/issues) · [Build plan](PLAN.md) · [Acceptance script](../scripts/accept.sh)
+[Open issues](https://github.com/Kodade/dead-frequency/issues) · [Build plan](PLAN.md) · [Design guide](../DESIGN.md) · [Acceptance script](../scripts/accept.sh)

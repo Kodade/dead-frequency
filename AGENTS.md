@@ -17,6 +17,8 @@ scripts/accept.sh
 
 ## Architecture
 
+Use the [design guide](DESIGN.md) and [sonar study](assets/brand/sonar.html) for visual reference. Keep promotional artwork and browser studies excluded from Godot imports.
+
 `project.godot` boots `scenes/main.tscn`. Keep scene composition in `scenes/`, simulation math and rules in `scripts/` and headless tests in `tests/`. Use the physics tick for forces.
 
 Use a 3D dive volume with a collision hull and fixed-step thrust. Keep sonar returns, audible events and creature awareness separate. A ping reveals a historical contact at its measured range.
