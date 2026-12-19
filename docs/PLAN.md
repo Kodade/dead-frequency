@@ -6,14 +6,14 @@
 
 The chart ends at the wreck. One ping could reveal the gap in the hull. It could also tell whatever is circling the ship exactly where to find you.
 
-Start with **first dive**. Pilot from the buoy to one wreck, ping a hidden contact, recover a recorder and surface. Allow abort and retry. Use simple geometry until the central interaction is convincing. Collect a reproducible playtest before adding content.
+Start with [**first dive**](FIRST-DIVE.md). Pilot from the buoy to one wreck, ping a hidden contact, recover a recorder and surface. Allow abort and retry. Use simple geometry until the central interaction is convincing. Collect a reproducible playtest before adding content.
 
 ## Delivery order
 
 | ID | Deliverable | Depends on | Done when |
 | --- | --- | --- | --- |
 | M0 | Scaffold and acceptance checks | — | Run scripts/accept.sh and open the starter preview from a clean checkout. |
-| M1 | First dive | M0 | Pilot from the buoy to one wreck, ping a hidden contact, recover a recorder and surface. Allow abort and retry. |
+| M1 | [First dive · playable](FIRST-DIVE.md) | M0 | Pilot from the buoy to one wreck, ping a hidden contact, recover a recorder and surface. Allow abort and retry. |
 | M2 | Silent running | M1 | Make a hunter investigate the last audible ping. Give the pilot a way to evade it by cutting thrust and changing depth. |
 | M3 | Life support | M2 | Balance battery, oxygen and hull leaks. Distinguish each failure and verify a low-resource rescue route. |
 | M4 | Lost recordings | M3 | Connect wrecks and a research station with recoverable recordings, transcripts, local progress and a desktop export smoke test. |

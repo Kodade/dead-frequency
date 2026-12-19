@@ -6,9 +6,9 @@ Open this repository as its own project in T3 Code. Select Astra 6.3 in a fresh 
 Orchestrate Dead Frequency in Kodade/dead-frequency. Work only in this checkout.
 Read AGENTS.md, README.md, DESIGN.md, docs/PLAN.md and the current GitHub issues.
 Verify the branch and run scripts/accept.sh before editing. Use the standard Godot 4.8 editor.
-Start with the first unfinished milestone. At handoff it is M1, First dive.
+Start with the first unfinished milestone. After First dive it is M2, Silent running.
 
-Pilot from the buoy to one wreck, ping a hidden contact, recover a recorder and surface. Allow abort and retry.
+Replay docs/FIRST-DIVE.md first. Make a hunter investigate the last audible ping. Let the pilot evade it by cutting thrust and changing depth. Keep sound events independent of historical sonar returns.
 
 Open assets/brand/sonar.html locally to compare fresh, stale and expired returns. In the scaffold the wreck is sqrt(27) units from the origin. A 4.5-unit pulse misses. Calculate range in 3D and preserve each sample's position and time. The study's timings are illustrative.
 

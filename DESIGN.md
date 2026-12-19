@@ -8,7 +8,7 @@
 
 ![At 86 metres depth, an orange sub approaches a breach. The last sonar return is 5.2 metres away and 0.2 seconds old.](assets/brand/first-dive.png)
 
-Open the [sonar study](assets/brand/sonar.html) locally. Press **Send ping**, then compare **Fresh return** and **Stale return**. Sound starts off. This is an interactive illustration with a fixed camera. The M0 Godot scene still uses primitive shapes. Follow the [build plan](docs/PLAN.md) for playable work.
+Open the [sonar study](assets/brand/sonar.html) locally. Press **Send ping**, then compare **Fresh return** and **Stale return**. Sound starts off. This is an interactive illustration with a fixed camera. The playable scene uses procedural geometry. Follow the [build plan](docs/PLAN.md) for playable work.
 
 ### Camera and lighting
 
@@ -37,7 +37,7 @@ Keep the center clear. Anchor instruments 36–40 px from the edges at the refer
 | Stale sample | Broken amber diamond, **Stale return**, increasing age | None |
 | Expired | Remove both markers and clear range | None |
 
-The [fixture](scripts/study.gd) puts the wreck at (5, −1, −1) relative to the origin. The distance is √27, about 5.196 units. A 4.5-unit pulse misses. The study treats a unit as a metre, advances the radius at 5 m/s and stops at 8 m. The contact appears at about 1.04 s. It goes stale two seconds **after contact** and clears after four. These are review values for a single sample. Tune the playable pulse in M1. Test the exact boundary and depth offset using the simulation's physics tick.
+The [fixture](tests/smoke.gd) puts the wreck at (5, −1, −1) relative to the origin. The distance is √27, about 5.196 units. A 4.5-unit pulse misses. The study treats a unit as a metre, advances the radius at 5 m/s and stops at 8 m. The contact appears at about 1.04 s. It goes stale two seconds **after contact** and clears after four. These are review values for a single sample. M1 uses these timings with a deeper contact in the hold. Test the exact boundary and depth offset using the simulation's physics tick.
 
 ### Feedback by milestone
 
