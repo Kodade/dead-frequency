@@ -2,4 +2,59 @@
 
 Pilot a submarine through silent wrecks where every sonar pulse can give you away.
 
-MIT · Initial scaffold
+**Single-player** · Godot 4.8 · GDScript · Desktop first · [MIT](LICENSE)
+
+> **Development status — M0**
+> The starter scene and automated checks are ready. The features below describe upcoming milestones. There is no published build yet.
+
+The chart ends at the wreck. One ping could reveal the gap in the hull. It could also tell whatever is circling the ship exactly where to find you.
+
+## How a session plays
+
+1. Descend from a support vessel and navigate a wreck with a dim lamp and intermittent sonar.
+2. Balance battery, oxygen and hull damage while deciding when to ping and when to drift silently.
+3. Recover recordings from abandoned facilities and return to the vessel to hear what happened.
+
+## Feel and controls
+
+Green phosphor returns, scratched instrument glass, distant hull knocks and lights just beyond visual range. Make every critical warning available visually.
+
+**Proposed controls** — WASD for thrust and yaw, Q/E for depth, Space for a sonar pulse, F for recovery and Escape to pause.
+
+## Run the scaffold
+
+Install the standard Godot 4.8 stable editor and put `godot` on PATH. From the repository root run
+
+```sh
+godot --editor --path .
+# Or run directly
+godot --path .
+scripts/accept.sh
+```
+
+`scripts/accept.sh` imports the project, runs a headless scene test and boots the main scene for a few frames. Test controls and packaging separately.
+
+## First playable build
+
+Pilot from the buoy to one wreck, ping a hidden contact, recover a recorder and surface. Allow abort and retry.
+
+## Roadmap
+
+- **M1** · First dive
+- **M2** · Silent running
+- **M3** · Life support
+- **M4** · Lost recordings
+
+See the [build plan](docs/PLAN.md) for dependencies, the [issue tracker](https://github.com/Kodade/dead-frequency/issues) for active work and the [orchestrator handoff](docs/HANDOFF.md) to start development.
+
+## Technical direction
+
+Use a 3D dive volume with a collision hull and fixed-step thrust. Keep sonar returns, audible events and creature awareness separate. A ping reveals a historical contact at its measured range.
+
+Target macOS, Windows and Linux. A later web edition at `frequency.kodade.com` depends on measured browser performance. Keep saves and records on the player's device. No sign-in, multiplayer, telemetry or game server. Bundle runtime resources locally.
+
+## Contributing and license
+
+Read [AGENTS.md](AGENTS.md) for the project layout and checks. Include a repeatable test and describe the playtest in each gameplay PR.
+
+Original project code and assets use the [MIT license](LICENSE). Use original designs, sounds and names. Document imported material, sources and redistribution terms in [credits](CREDITS.md).
