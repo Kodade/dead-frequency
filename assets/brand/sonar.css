@@ -1,0 +1,33 @@
+* { box-sizing: border-box }
+:root { color-scheme: dark; --ink:#031014; --green:#75ffaa; --white:#e1ece2; --muted:#92b7b6; --amber:#ffcb65 }
+body { margin:0; padding:0 3vw 2rem; background:var(--ink); color:var(--white); font:16px/1.45 system-ui,sans-serif }
+main { max-width:1280px; margin:auto }
+header,.row { display:flex; align-items:center; flex-wrap:wrap; gap:12px }
+header { justify-content:space-between; padding:18px 0; text-transform:uppercase }
+header span,footer,output { font:500 14px/1.5 "IBM Plex Mono",monospace; color:var(--muted) }
+h1 { margin:0; font-size:24px; letter-spacing:.04em }
+figure { position:relative; aspect-ratio:16/9; margin:0; overflow:hidden }
+img,svg { display:block; position:absolute; width:100%; height:100% }
+svg { color:var(--green) }
+svg.stale { color:var(--amber) }
+text { font:600 17px "IBM Plex Mono",monospace; fill:var(--white); letter-spacing:1px }
+.cap { font-size:16px; letter-spacing:2.3px }
+.quiet { fill:var(--muted) }
+.goal { font:600 31px "Barlow",system-ui,sans-serif; letter-spacing:0 }
+.number { font-size:36px; letter-spacing:0 }
+.target { stroke:var(--ink); stroke-width:2.5; fill:currentColor }
+.stale .target { stroke:currentColor; stroke-dasharray:5 3; fill:var(--ink) }
+#tag,#mode { fill:currentColor }
+section { padding-top:20px }
+button { background:#0d292d; color:var(--white); min-height:44px; font:600 15px system-ui; border:1px solid #4b7775; border-radius:3px; padding:8px 16px; cursor:pointer }
+#play,button:hover { background:var(--green); color:var(--ink) }
+:focus-visible { outline:3px solid var(--amber); outline-offset:4px }
+label { margin-left:auto }
+output { color:var(--green); font-size:17px }
+input { width:100%; accent-color:var(--green); margin:0; height:48px }
+@media(max-width:680px){
+ .row { display:grid; grid-template-columns:1fr 1fr; gap:8px }
+ button { padding:8px 4px; font-size:14px }
+ label { margin:0; font-size:14px }
+ output { text-align:right }
+}

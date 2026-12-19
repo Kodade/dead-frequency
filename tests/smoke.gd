@@ -2,6 +2,11 @@ extends SceneTree
 
 
 func _initialize() -> void:
+	var icon := ProjectSettings.get_setting("application/config/icon", "") as String
+	if icon.is_empty() or not ResourceLoader.exists(icon, "Texture2D"):
+		push_error("Missing application icon")
+		quit(1)
+		return
 	var scene := load("res://scenes/main.tscn") as PackedScene
 	var main := scene.instantiate()
 	root.add_child(main)
